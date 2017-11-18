@@ -9,4 +9,4 @@
 ## [机器学习](https://github.com/xiansight/kb/wiki/machinelearning)  
 ## [深度学习](https://github.com/xiansight/kb/wiki/deeplearning)  
 ## [自然语言处理NLP](https://github.com/xiansight/kb/wiki/nlp)  
-## [大数据]()
+## [大数据](https://github.com/xiansight/kb/wiki/bigdata)
