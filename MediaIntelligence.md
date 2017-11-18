@@ -1,13 +1,13 @@
 
-媒体智能
+# 媒体智能
 
-# 理论  
-
-
-# 技术  
+## 理论  
 
 
-# 需求/业务  
+## 技术  
+
+
+## 需求  
 媒体智能的三大应用领域：精准传播，智能生产，数据服务  
 ### 精准传播  
 * 智能生产  
@@ -23,12 +23,10 @@
 智能搜索  
 
 
-# 应用/产品  
+## 产品  
+
+## [专家](https://github.com/xiansight/mi/wiki/mispecialist)
+## [公司](https://github.com/xiansight/mi/wiki/micompany)
 
 
 
-> 附录：媒体智能用语表
-
-> [附录：媒体智能专家名录](https://github.com/xiansight/mi/wiki/mispecialist)
-
-> [附录：媒体智能企业名录](https://github.com/xiansight/mi/wiki/micompany)
