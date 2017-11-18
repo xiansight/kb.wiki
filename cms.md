@@ -3,7 +3,7 @@ Welcome to the cms wiki!
 内容管理技术
 > 目录
 # 1. 技术领域
-* [1.1. 网站内容管理(Web Content Management)](https://github.com/xiansight/cms/wiki/wcms)
+* 1.1. 网站内容管理(Web Content Management)
 * 1.2. 商业内容管理(Business Content Management)
 * 1.3. 内容分析(Content Analytics)
 * 1.4. 数字资产管理(Digital Asset Management)
