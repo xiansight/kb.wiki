@@ -9,4 +9,4 @@
 
 > [附录：媒体智能专家名录](https://github.com/xiansight/mi/wiki/mispecialist)
 
-> 附录：媒体智能企业名录
+> [附录：媒体智能企业名录](https://github.com/xiansight/mi/wiki/micompany)
