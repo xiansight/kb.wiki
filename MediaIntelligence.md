@@ -76,7 +76,7 @@
      * 用户内容推荐   
 
 ### 智能生产  
- * 机器人写稿  
+ * [机器人写稿](https://github.com/xiansight/kb/wiki/robotwritter)   
  * 稿件自动标引  
  * 视频合成  
 
