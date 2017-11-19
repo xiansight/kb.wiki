@@ -5,7 +5,7 @@
 
 ## [内容管理CMS](https://github.com/xiansight/kb/wiki/cms)
 
-## [人工智能](https://github.com/xiansight/kb/wiki/artificialintelligence)  
+## [人工智能](https://github.com/xiansight/kb/wiki/ai)  
 ## [机器学习](https://github.com/xiansight/kb/wiki/machinelearning)  
 ## [深度学习](https://github.com/xiansight/kb/wiki/deeplearning)  
 ## [自然语言处理NLP](https://github.com/xiansight/kb/wiki/nlp)  
