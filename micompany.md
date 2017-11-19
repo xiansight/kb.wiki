@@ -1,6 +1,6 @@
 # 媒体智能企业名录
 
-## [中科闻歌]()  
+## [中科闻歌](https://github.com/xiansight/kb/wiki/zkwg)  
 ### 产品  
 
 ## 英国国家通讯社和UrbsMedia  
