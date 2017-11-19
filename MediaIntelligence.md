@@ -6,13 +6,13 @@
 **Media2.0架构**：精准传播、智能生产、数据服务
 
 
-## 理论  
+## 一、理论  
 
 
-## 技术  
+## 二、技术  
 
 
-## 需求  
+## 三、需求  
 媒体智能的三大应用领域：精准传播，智能生产，数据服务  
 ### 精准传播  
  * 监：传播舆情监控  
@@ -81,10 +81,10 @@
   
 
 
-## 产品  
+## 四、产品  
 
-## [专家](https://github.com/xiansight/mi/wiki/mispecialist)
-## [公司](https://github.com/xiansight/mi/wiki/micompany)
+## 五、[专家](https://github.com/xiansight/mi/wiki/mispecialist)
+## 六、[公司](https://github.com/xiansight/mi/wiki/micompany)
 
-## 招标项目  
-## 评标专家  
+## 七、招标项目  
+## 八、评标专家  
