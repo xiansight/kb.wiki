@@ -27,7 +27,7 @@
 ## 二、内容传播  
 ***
 ### 媒体大数据  
-* 百分点  
+* [百分点](https://github.com/xiansight/kb/wiki/bfd)  
 * 凡闻  
 
 ## 三、内容运营  
