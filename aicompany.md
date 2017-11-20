@@ -19,6 +19,12 @@
 ***
 
 
+## 媒体智能  
+
+***
+[媒体智能公司](https://github.com/xiansight/kb/wiki/micompany)  
+
+
 ## 科大讯飞  
 ### 产品
 科大讯飞AI儿童手表  
