@@ -181,3 +181,9 @@
 * 微软 Cortana   
 
 ## 五、[公司](https://github.com/xiansight/kb/wiki/nlpcompany)    
+
+## 六、开源项目  
+https://github.com/carpedm20/lstm-char-cnn-tensorflow  
+https://github.com/zoneplus/DL4NLP   
+https://github.com/HIT-SCIR/scir-training-day   
+
