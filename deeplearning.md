@@ -54,6 +54,7 @@ Hinton与他的两个研究生，Abdel-rahman Mohamed和George Dahl，展现了�
 * 序列-序列模型  
 * 浅层神经网络  
   * word2vec  
+  * SVM  
 
 ### 编程语言  
 * [Python](https://github.com/xiansight/kb/wiki/python)  
