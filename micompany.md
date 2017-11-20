@@ -81,6 +81,22 @@ Conversica
 Blackmore  
 loom systems  
 sage    
+Sujitech  
+沃达丰  
+conversable  
+亚马逊  
+助理来也  
+Digital genius  
+凡豆科技  
+demisto  
+美国银行  
+Polly  
+谷歌  
+Warby parker  
+阿里巴巴  
+sapien  
+24me  
+
 
 
 ### 英国国家通讯社和UrbsMedia   
