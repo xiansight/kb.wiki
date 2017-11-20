@@ -1,3 +1,34 @@
 # 自然语言处理  
 
-## [NLP公司](https://github.com/xiansight/kb/wiki/nlpcompany)  
+## 理论  
+
+***
+
+## 技术  
+
+***
+### 理解单词  
+* 分词  
+* 词性标注  
+* 提取关键词  
+* 提取实体  
+
+### 理解句子  
+* 句法分析  
+
+### 理解篇章  
+* 文本分类  
+* 文本聚类  
+
+***
+
+
+## 需求  
+
+***
+
+## 产品  
+
+***
+
+## [公司](https://github.com/xiansight/kb/wiki/nlpcompany)  
