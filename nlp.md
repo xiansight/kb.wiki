@@ -45,6 +45,7 @@
   * 单篇文摘  
   * 多篇文摘  
 * 文本分类（Text categorization）  
+对文档进行分类，一般需要经过两个步骤：（1）文本表示，以及（2）学习。文本表示将无结构化的文本内容转化成结构化的特征向量形式，作为分类模型的输入。在得到文本对应的特征向量后，就可以采用各种分类或聚类模型，根据特征向量训练分类器。  
   * 文本表示  
   * 学习分类  
   * 分类模型  
@@ -71,7 +72,8 @@
     * k-means  
     * 层次聚类或谱聚类（spectral clustering）  
 * 自然语言生成（Natural language generation）  
-* 信息检索（Information retrieval）  
+* 信息检索（Information retrieval, IR）  
+  * 语义搜索（Semantic Search）  
 * 信息抽取（Information extraction）  
 
 
@@ -84,10 +86,10 @@
 
 ## OCR文字识别  
 ## 文本检索  
-## 文本分类  
-## 信息抽取  
-## OCR文字识别  
-## OCR文字识别  
+## 新闻分类  
+## 互联网观点挖掘  
+## 垃圾邮件检测  
+## 搜索引擎  
 ## OCR文字识别  
 
 ## 产品  
