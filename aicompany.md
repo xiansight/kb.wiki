@@ -88,6 +88,10 @@
 ***
 
 ## 图像  
+* 科大讯飞  
+* 声智科技  
+<http://www.soundai.com>
+
 
 ***
 * 旷视科技（ Face++）  
@@ -107,5 +111,4 @@
 
 ***
 [媒体智能公司列表](https://github.com/xiansight/kb/wiki/micompany)  
-
 
