@@ -90,8 +90,9 @@
 ## 图像  
 * 科大讯飞  
 * 声智科技  
-<http://www.soundai.com>
-
+<http://www.soundai.com>  
+* 云从科技  
+<http://www.cloudwalk.cn>人工智能国家队。
 
 ***
 * 旷视科技（ Face++）  
@@ -111,4 +112,3 @@
 
 ***
 [媒体智能公司列表](https://github.com/xiansight/kb/wiki/micompany)  
-
