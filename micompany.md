@@ -9,16 +9,10 @@
   
   
 ## 聊天机器人公司  
-***  
-* 个爱因互动  
-* 思必驰  
-* 科大讯飞  
-* 萝卜科技  
+***   
 * Boxever  
-* 微软  
 * Talla   
 * 法律律实验室  
-* 三星  
 * Chattel  
 * admithub  
 * Sophiebot  
@@ -26,11 +20,8 @@
 * motion al  
 * Ahoy . ai  
 * mode . ai  
-* LG  
-* 蚂蚁金服  
 * replyyes  
 * 竹间智能  
-* 金童软件  
 * Eternime  
 * Visabot  
 * hydro  
@@ -40,7 +31,6 @@
 * Nanorep  
 * babylon health  
 * Joshua browder  
-* 京东金融  
 * clarity money  
 * trim  
 * 迪士尼  
@@ -63,7 +53,6 @@
 * 金刚蚁机器人  
 * FIow.aI  
 * pypestream  
-* 苹果  
 * joshua browder  
 * hutoma  
 * assist inc  
@@ -86,16 +75,12 @@
 * Sujitech  
 * 沃达丰  
 * conversable  
-* 亚马逊  
-* 助理来也  
 * Digital genius  
 * 凡豆科技  
 * demisto  
 * 美国银行  
 * Polly  
-* 谷歌  
 * Warby parker  
-* 阿里巴巴  
 * sapien  
 * 24me  
 * 科大讯飞  
