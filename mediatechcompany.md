@@ -4,7 +4,7 @@
 ***
 ### 采编  
 * [方正](https://github.com/xiansight/kb/wiki/fz)  
-* 拓尔思TRS    
+* [拓尔思TRS](https://github.com/xiansight/kb/wiki/trs)    
 
 ### CMS  
 * 思拓CMSTop  
