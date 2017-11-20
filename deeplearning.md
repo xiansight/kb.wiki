@@ -18,13 +18,15 @@
 
 ### 编程语言  
 * [Python](https://github.com/xiansight/kb/wiki/python)  
+
+
 ### 框架技术  
 * [tensorflow](https://github.com/xiansight/kb/wiki/tensorflow)  
 * Caffe  
 * Keras    
 * MXNet  
 
- 
+
 ## 三、需求  
 ***
 
@@ -44,6 +46,11 @@
 ***
 
 ## 七、开源项目  
+***  
 
+## 八、技术测评  
+* TRECVID  
+<http://trecvid.nist.gov>  
+TRECVID是视频检索领域最权威的国际评测，由美国国家标准技术局（National Institute of Standards and Technology, NIST）组织，得到了包括美国国防部高级研究计划局 (DARPA) 在内的美国多个政府部门的支持，代表国际视频相关技术的领先水平。  
+ 
 
-***
