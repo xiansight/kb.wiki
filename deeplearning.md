@@ -9,7 +9,7 @@
 
 ### 算法  
 * 多层感知器（MLP）  
-* 卷积神经网络（CNN）  
+* 卷积神经网络（[CNN](https://github.com/xiansight/kb/wiki/cnn)）  
 * 递归神经网络（RNN）  
 * 长短期记忆网络（LSTM）  
 * 序列-序列模型  
