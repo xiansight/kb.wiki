@@ -56,6 +56,31 @@ hitachi
 Albrain  
 波兰Airo银行  
 robo    
+乐聚机器人  
+金刚蚁机器人  
+FIow.aI  
+pypestream  
+苹果  
+joshua browder  
+hutoma  
+assist inc  
+快商通  
+wit . ai   
+萝卜科技  
+healthjoy  
+Anki  
+出门问问  
+Ozlo  
+心苏格格兰银行  
+everstring  
+VTL  
+蓦然认知  
+Manthan software  
+Services  
+Conversica  
+Blackmore  
+loom systems  
+sage    
 
 
 ### 英国国家通讯社和UrbsMedia   
