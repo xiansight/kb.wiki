@@ -229,7 +229,7 @@ PC浏览器插件自动合成视频
 垂直领域搜索引擎  
 * 达观数据  
 文本挖掘API
-* 拓尔思  
+* [拓尔思TRS](https://github.com/xiansight/kb/wiki/trs)  
 文本挖掘产品TRS DL-CKM8.0
 * Clarifai  
 婚庆图像管理解决方案
