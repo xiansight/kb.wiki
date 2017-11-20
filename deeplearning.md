@@ -20,7 +20,11 @@
 * [Python](https://github.com/xiansight/kb/wiki/python)  
 ### 框架技术  
 * [tensorflow](https://github.com/xiansight/kb/wiki/tensorflow)  
+* Caffe  
+* Keras    
+* MXNet  
 
+ 
 ## 三、需求  
 ***
 
