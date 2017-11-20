@@ -11,6 +11,13 @@
 * 隐马尔科夫模型（HMM）  
 * 条件随机场（CRF）  
 * 结构化支持向量机（Structural SVM）  
+* 多层感知器（MLP）  
+* 卷积神经网络（CNN）  
+* 递归神经网络（RNN）  
+* 长短期记忆网络（LSTM）  
+* 序列-序列模型  
+* 浅层神经网络  
+  * word2vec  
 
 
 ## 二、技术  
@@ -34,7 +41,7 @@
   * 专有名词识别  
 * 新词识别  
 * 文字校对（Text-proofing）  
-
+### 理解短语  
 ### 理解句子  
 * 句法分析（Parsing)    
 根据文法规则的来源不同，句法分析器的构建方法总体来说可以分为两大类：人工书写规则，从数据中自动学习规则。  
@@ -58,8 +65,9 @@
     * 内容选择  
     * 内容组织    
   * 生成式摘要（abstractive summarization）     
-
 * 语义分析  
+* 语义表示  
+语义表示正从符号表示发展到分布表示。没有句法分析，也可以直接做端到端的直接的实体关系抽取，本质上句法分析是人为定义的层次，在端到端的数据量非常充分，可以直接进行信息抽取的时候，那么不用句法分析，也能达到类似的效果。当端到端的数据不充分时，才需要人为划分层次。
 * 事件抽取  
 * 关系抽取  
 * 文本分类（Text categorization）  
@@ -141,8 +149,9 @@
 * 逻辑推理  
 * 知识图谱或知识库（Knowledge Graph）  
 * 知识工程  
-* 语言生成  
-
+* 文本生成  
+文本生成这两年很火，从生成古诗词到生成新闻报道到再到写作文。这方面的研究价值很大，它的趋势是从生成规范性的文本到生成自由文本。比如，我们可以从数据库里面生成一个可以模板化的体育报道，这个模板是很规范的。然后我们可以再向自由文本过渡，比如写作文。  
+* 阅读理解  
 
 ***
 
@@ -150,6 +159,7 @@
 ## 三、需求  
 
 ***
+NLP首先是会在信息准备的充分的，并且服务方式本身就是知识和信息的领域产生突破。如司法领域，它的服务本身也有信息，它就会首先使用NLP。NLP最主要将会用在以下五个领域，医疗、金融、教育、媒体和司法。  
 
 ## OCR文字识别  
 ## 文本检索  
@@ -182,8 +192,18 @@
 
 ## 五、[公司](https://github.com/xiansight/kb/wiki/nlpcompany)    
 
-## 六、开源项目  
+***
+
+## 六、专家  
+
+***
+
+### 刘挺  
+哈尔滨工业大学刘挺教授  
+[自然语言处理的十个发展趋势](http://mp.weixin.qq.com/s?src=11&timestamp=1511148646&ver=525&signature=MYtb7X7x6VSi9l1LrrTD*YTUUynV1ulKYWkUs9-eOw4jOawdWeEbBEbYouHDSHFtiAyeN4mHPpPrncvbYVn-Kcq4UP9XLZZ2HmWuVhgUBgoYB3t*AbhivduhBEOldQOn&new=1)  
+
+
+## 七、开源项目  
 https://github.com/carpedm20/lstm-char-cnn-tensorflow  
 https://github.com/zoneplus/DL4NLP   
 https://github.com/HIT-SCIR/scir-training-day   
-
