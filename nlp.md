@@ -47,7 +47,29 @@
 * 文本分类（Text categorization）  
   * 文本表示  
   * 学习分类  
+  * 分类模型  
+文本分类模型研究层出不穷，随着深度学习的发展，深度神经网络模型也在文本分类任务上取得了巨大进展。文本分类模型划分为以下三类
+    * 基于规则的分类模型   
+      * 决策树（Decision Tree）  
+      * 随机森林（Random Forest）  
+      * RIPPER算法
+    * 基于机器学习的分类模型   
+      * 贝叶斯分类器（Naïve Bayes）  
+      * 线性分类器（逻辑回归Logistic Regression）  
+      * 支持向量机（Support Vector Machine, SVM）  
+      * 最大熵分类器  
+    * 基于神经网络的方法   
+      * 多层感知机（Multilayer Perceptron, MLP） 
+前向神经网络：多层感知机（Multilayer Perceptron, MLP）是一种典型的前向神经网络。它能够自动学习多层神经网络，将输入特征向量映射到对应的类别标签上。  
+      * 卷积神经网络（Convolutional Neural Network, CNN）  
+      * 循环神经网络（Recurrent Neural Network, RNN）  
+基于 CNN 和 RNN 的文本分类模型输入均为原始的词序列，输出为该文本在所有类别上的概率分布。词序列中的每个词项均以词向量的形式作为输入。  
+      * 长短时记忆网络（LSTM）  
+
 * 文本聚类  
+  * 聚类算法  
+    * k-means  
+    * 层次聚类或谱聚类（spectral clustering）  
 * 自然语言生成（Natural language generation）  
 * 信息检索（Information retrieval）  
 * 信息抽取（Information extraction）  
