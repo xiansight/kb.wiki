@@ -17,9 +17,9 @@
   * word2vec  
 
 ### 编程语言  
-* Python  
+* [Python](https://github.com/xiansight/kb/wiki/python)  
 ### 框架技术  
-* tensorflow  
+* [tensorflow](https://github.com/xiansight/kb/wiki/tensorflow)  
 
 ## 三、需求  
 ***
