@@ -8,30 +8,54 @@
 
 ## 聊天机器人公司  
 ***  
-个爱因互动
-思必驰
-科大讯飞
-Boxever
-微软
-Talla
-法律律实验室
-三星
-Chattel
-admithub
-Sophiebot
-Etrade
-motion al
-Ahoy . ai
-mode . ai
-LG
-蚂蚁金服
-replyyes
-竹间智能
-金童软件
-Eternime
-Visabot
-hydro
-touchkin
+个爱因互动  
+思必驰  
+科大讯飞  
+Boxever  
+微软  
+Talla   
+法律律实验室  
+三星  
+Chattel  
+admithub  
+Sophiebot  
+Etrade  
+motion al  
+Ahoy . ai  
+mode . ai  
+LG  
+蚂蚁金服  
+replyyes  
+竹间智能  
+金童软件  
+Eternime  
+Visabot  
+hydro  
+touchkin  
+Sound hound  
+api,a  
+Nanorep  
+babylon health  
+Joshua browder  
+京东金融  
+clarity money  
+trim  
+迪士尼  
+星巴克  
+Spixii  
+Nohold  
+小西科技  
+Facebook  
+tradeshift  
+Sprout social  
+Myra labs  
+少乐驾科技  
+微软亚洲研究院  
+Santander bank  
+hitachi  
+Albrain  
+波兰Airo银行  
+robo    
 
 
 ### 英国国家通讯社和UrbsMedia   
