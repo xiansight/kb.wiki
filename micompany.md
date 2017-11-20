@@ -5,6 +5,35 @@
 
 ### [百分点](https://github.com/xiansight/kb/wiki/bfd)  
 ### [中科闻歌](https://github.com/xiansight/kb/wiki/zkwg)  
+
+## 聊天机器人公司  
+***  
+个爱因互动
+思必驰
+科大讯飞
+Boxever
+微软
+Talla
+法律律实验室
+三星
+Chattel
+admithub
+Sophiebot
+Etrade
+motion al
+Ahoy . ai
+mode . ai
+LG
+蚂蚁金服
+replyyes
+竹间智能
+金童软件
+Eternime
+Visabot
+hydro
+touchkin
+
+
 ### 英国国家通讯社和UrbsMedia   
 写稿机器人.RADAR
 
