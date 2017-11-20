@@ -1,7 +1,7 @@
 # 人工智能  
 
-## 理论  
-## 技术  
-## 需求  
-## 产品  
-## [公司](https://github.com/xiansight/kb/wiki/aicompany)
+## 一、理论  
+## 二、技术  
+## 三、需求  
+## 四、产品  
+## 五、[公司](https://github.com/xiansight/kb/wiki/aicompany)  
