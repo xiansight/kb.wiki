@@ -88,7 +88,7 @@
 * 涂存超  
 清华大学，文本分类(Text Classification) 专家  
 * 刘知远  
-清华大学，文本分类(Text Classification) 专家  
+清华大学计算机系助理研究员，文本分类(Text Classification)专家,[新浪微博](https://weibo.com/zibuyu9?refer_flag=1005055014_)    
 * 黄民烈   
 清华大学,情感分析(sentiment analysis) 专家   
 * 刘奕群  
@@ -114,4 +114,3 @@
 ### 强化学习  
 * Richard Sutton
 强化学习领军人物,著作经典教材《强化学习》第二版[电子版下载](http://incompleteideas.net/sutton/book/bookdraft2017nov5.pdf)。  
-
