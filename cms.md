@@ -19,8 +19,17 @@
 * 文档搜索  
 * 元数据管理  
 * 工作流管理    
-### 企业内容管理(Enterprise Content Management (ECM))
-### 文件存储和分享(File Storage and Sharing)
+### 企业内容管理(Enterprise Content Management (ECM))  
+* 协同编辑  
+* 用户权限管理  
+* 流程管理  
+* 多文档类型  
+* 版本管理  
+* 元数据管理  
+* 自动工作流  
+### 文件存储和分享(File Storage and Sharing)  
+搜索引擎  
+
 ### 知识管理(Knowledge Management)  
 * [知识图谱技术](https://github.com/xiansight/kb/wiki/kg)  
 ### 本地化(Localization)
