@@ -123,7 +123,7 @@
 贤二小法师是北京龙泉寺推出的智能机器人，它能够在网上与人们对话，把佛学中的一些哲理用聪明又卖萌的形式说出来。这个小机器人用到的只是非常简单的人工智能技术，却引起了很多人对龙泉寺的好奇，不仅让佛法文化更加喜闻乐见，还带动了“贤二小法师”以及龙泉寺其他周边产品的市场。  
 
 
-## 五、[专家](https://github.com/xiansight/mi/wiki/mispecialist)
+## 五、[专家](https://github.com/xiansight/mi/wiki/aizhuanjia)
 ## 六、[公司](https://github.com/xiansight/mi/wiki/micompany)
 
 ## 七、招标项目  
