@@ -15,6 +15,7 @@
 ## 二、技术  
 ### [nlp技术](https://github.com/xiansight/kb/wiki/nlp)  
 ### [深度学习](https://github.com/xiansight/kb/wiki/deeplearning)  
+### [大数据应用技术](https://github.com/xiansight/kb/wiki/bigdata)  
 
 ## 三、需求  
 媒体智能的三大应用领域：精准传播，智能生产，数据服务  
