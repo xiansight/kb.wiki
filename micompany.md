@@ -13,6 +13,10 @@
 * [百度舆情](https://github.com/xiansight/kb/wiki/bdyq)   
 * [极光](https://github.com/xiansight/kb/wiki/jw)   
 * [易观](https://github.com/xiansight/kb/wiki/yg)     
+
+## NLP语义基础分析公司  
+***  
+* [nlp语义基础分析公司名录](https://github.com/xiansight/kb/wiki/nlpcompany)  
   
 ## 聊天机器人公司  
 ***   
