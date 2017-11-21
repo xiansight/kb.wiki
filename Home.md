@@ -7,5 +7,5 @@
 ## [机器学习ML](https://github.com/xiansight/kb/wiki/machinelearning)  
 ## [人工智能AI](https://github.com/xiansight/kb/wiki/ai)  
 ## [大数据应用](https://github.com/xiansight/kb/wiki/bigdata)  
+## [语料](https://github.com/xiansight/kb/wiki/yuliao) 
 ## [内容管理CMS](https://github.com/xiansight/kb/wiki/cms)  
-
