@@ -5,8 +5,14 @@
 
 * [百分点](https://github.com/xiansight/kb/wiki/bfd)  
 * [中科闻歌](https://github.com/xiansight/kb/wiki/zkwg)  
-  
-  
+* [凡闻科技](https://github.com/xiansight/kb/wiki/fwkj)    
+* [海量](https://github.com/xiansight/kb/wiki/hl)   
+* [荣之联](https://github.com/xiansight/kb/wiki/rzl)   
+* [国双](https://github.com/xiansight/kb/wiki/gs)   
+* [华栖云](https://github.com/xiansight/kb/wiki/hxy)   
+* [百度舆情](https://github.com/xiansight/kb/wiki/bdyq)   
+* [极光](https://github.com/xiansight/kb/wiki/jw)   
+* [易观](https://github.com/xiansight/kb/wiki/yg)     
   
 ## 聊天机器人公司  
 ***   
