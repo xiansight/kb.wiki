@@ -194,13 +194,10 @@ NLP首先是会在信息准备的充分的，并且服务方式本身就是知�
 
 ***
 
-## 六、专家  
+## 六、[专家](https://github.com/xiansight/kb/wiki/aizhuanjia)  
 
 ***
 
-### 刘挺  
-哈尔滨工业大学刘挺教授  
-[自然语言处理的十个发展趋势](http://mp.weixin.qq.com/s?src=11&timestamp=1511148646&ver=525&signature=MYtb7X7x6VSi9l1LrrTD*YTUUynV1ulKYWkUs9-eOw4jOawdWeEbBEbYouHDSHFtiAyeN4mHPpPrncvbYVn-Kcq4UP9XLZZ2HmWuVhgUBgoYB3t*AbhivduhBEOldQOn&new=1)  
 
 
 ## 七、开源项目  
