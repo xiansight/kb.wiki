@@ -9,4 +9,3 @@
 ## [大数据应用](https://github.com/xiansight/kb/wiki/bigdata)  
 ## [内容管理CMS](https://github.com/xiansight/kb/wiki/cms)  
 
-## [外链资源](https://github.com/xiansight/kb/wiki/weblink)
