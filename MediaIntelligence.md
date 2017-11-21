@@ -13,7 +13,7 @@
 
 
 ## 二、技术  
-### [nlp技术](https://github.com/xiansight/kb/wiki/nlp)  
+### [NLP技术](https://github.com/xiansight/kb/wiki/nlp)  
 ### [深度学习](https://github.com/xiansight/kb/wiki/deeplearning)  
 ### [大数据应用技术](https://github.com/xiansight/kb/wiki/bigdata)  
 
