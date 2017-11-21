@@ -2,9 +2,23 @@
 
 ## 技术领域
 ### 网站内容管理(Web Content Management)
-### 商业内容管理(Business Content Management)
+### 商业内容管理(Business Content Management)  
+* 多文档类型  
+* 文档共享  
+* 元数据自动化  
+* 自动工作流  
+* 搜索引擎  
+* 团队协作  
 ### 内容分析(Content Analytics)
-### 数字资产管理(Digital Asset Management)
+### 数字资产管理(Digital Asset Management)  
+* 文档预览  
+* 版本管理  
+* 数据导入导出  
+* 多文档类型  
+* 文档内容转换 
+* 文档搜索  
+* 元数据管理  
+* 工作流管理    
 ### 企业内容管理(Enterprise Content Management (ECM))
 ### 文件存储和分享(File Storage and Sharing)
 ### 知识管理(Knowledge Management)  
