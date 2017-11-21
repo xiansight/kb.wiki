@@ -95,6 +95,7 @@
  * [NLP语义分析](https://github.com/xiansight/kb/wiki/nlp)  
  * 智能搜索  
  * 用户画像  
+ * 版权交易  
   
 ### 其他    
  * 机器人聊天    
