@@ -66,11 +66,11 @@
 
 ### 机器学习专家  
 * 周志华  
-南京大学计算机系的教授，ACM/AAAI/IEEE Fellow， 中国计算机学会人工智能专委主任。在20多年从事人工智能科研的道路上，不仅成长为国际学术舞台上有重要影响力的科学家，也是我国在这一领域科研水平逐渐与世界接轨的亲历者。欧洲科学院公布2017年院士增选结果，周志华当选欧洲科学院外籍院士。[周志华新浪微博]<https://weibo.com/zhouzh2012?refer_flag=1001030101_&is_all=1>  
+南京大学计算机系的教授，ACM/AAAI/IEEE Fellow， 中国计算机学会人工智能专委主任。在20多年从事人工智能科研的道路上，不仅成长为国际学术舞台上有重要影响力的科学家，也是我国在这一领域科研水平逐渐与世界接轨的亲历者。欧洲科学院公布2017年院士增选结果，周志华当选欧洲科学院外籍院士。[周志华新浪微博](https://weibo.com/zhouzh2012?refer_flag=1001030101_&is_all=1)  
 
 ### 强化学习  
 * Richard Sutton
-强化学习领军人物,著作经典教材《强化学习》第二版[电子版下载]<http://incompleteideas.net/sutton/book/bookdraft2017nov5.pdf>。  
+强化学习领军人物,著作经典教材《强化学习》第二版[电子版下载](http://incompleteideas.net/sutton/book/bookdraft2017nov5.pdf)。  
 
 
 
