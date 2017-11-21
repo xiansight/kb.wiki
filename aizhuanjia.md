@@ -63,6 +63,49 @@
 四院院士、计算机视觉之父——Thomas S. Huang 黄煦涛教授。  
 
 ### NLP专家  
+* 王少楠  
+中科院自动化研究所,语言认知模型专家  
+* 宗成庆  
+中科院自动化研究所,语言认知模型专家  
+* 赵军  
+中科院自动化研究所，自动问答(Question Answering, QA) 专家  
+* 刘康  
+中科院自动化研究所，自动问答(Question Answering, QA) 专家  
+* 何世柱  
+中科院自动化研究所，自动问答(Question Answering, QA) 专家  
+* 张家俊  
+中科院自动化研究所,机器翻译   
+* 宗成庆  
+中科院自动化研究所,机器翻译  
+* 黄萱菁  
+复旦大学，语言表示与深度学习专家  
+* 邱锡鹏  
+复旦大学，语言表示与深度学习专家  
+* 李涓子  
+清华大学，知识图谱与计算(Knowledge Graph，KG) 专家  
+* 候磊  
+清华大学，知识图谱与计算(Knowledge Graph，KG) 专家  
+* 涂存超  
+清华大学，文本分类(Text Classification) 专家  
+* 刘知远  
+清华大学，文本分类(Text Classification) 专家  
+* 黄民烈   
+清华大学,情感分析(sentiment analysis) 专家   
+* 刘奕群  
+清华大学，信息检索(Information Retrieval, IR) 专家  
+* 马少平  
+清华大学，信息检索(Information Retrieval, IR) 专家  
+* 孙乐  
+中国科学院软件研究所，信息抽取(Information Extraction) 专家  
+* 韩先培  
+中国科学院软件研究所，信息抽取(Information Extraction) 专家  
+* 万小军  
+北京大学，自动文摘专家  
+* 姚金戈  
+北京大学，自动文摘专家  
+* 刘挺  
+哈尔滨工业大学刘挺教授  
+[自然语言处理的十个发展趋势](http://mp.weixin.qq.com/s?src=11&timestamp=1511148646&ver=525&signature=MYtb7X7x6VSi9l1LrrTD*YTUUynV1ulKYWkUs9-eOw4jOawdWeEbBEbYouHDSHFtiAyeN4mHPpPrncvbYVn-Kcq4UP9XLZZ2HmWuVhgUBgoYB3t*AbhivduhBEOldQOn&new=1)  
 
 ### 机器学习专家  
 * 周志华  
@@ -71,6 +114,4 @@
 ### 强化学习  
 * Richard Sutton
 强化学习领军人物,著作经典教材《强化学习》第二版[电子版下载](http://incompleteideas.net/sutton/book/bookdraft2017nov5.pdf)。  
-
-
 
