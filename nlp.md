@@ -198,9 +198,16 @@ NLP首先是会在信息准备的充分的，并且服务方式本身就是知�
 
 ***
 
+## 七、学术机构    
+* ACL  
+* NAACL  
+* EMNLP  
+* AAAI  
+* IJCAI  
+* SIGIR  
+* CIKM  
 
-
-## 七、开源项目  
+## 八、开源项目  
 https://github.com/carpedm20/lstm-char-cnn-tensorflow  
 https://github.com/zoneplus/DL4NLP   
 https://github.com/HIT-SCIR/scir-training-day   
