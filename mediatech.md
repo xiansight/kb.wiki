@@ -1,11 +1,19 @@
 # 媒体技术
 
-## 理论  
-## 技术  
-## [需求](https://github.com/xiansight/kb/wiki/medianeeds)  
-## [产品](https://github.com/xiansight/kb/wiki/mediaproduct)  
-## [公司](https://github.com/xiansight/kb/wiki/mediatechcompany) 
-## [客户](https://github.com/xiansight/kb/wiki/mediacompany)
-## 专家
-## 招标项目
-## 评标专家
+## 一、理论  
+
+### 媒体技术标准   
+* IPTC国际标准  
+* CNML2.0标准  
+* 《中华人民共和国国家标准:中文新闻信息置标语言(GB/T 20092-2013)》 
+* 《中华人民共和国国家标准:中文新闻信息分类与代码(GB/T 2009)3-2013)》  
+
+ 
+## 二、技术  
+## 三、[需求](https://github.com/xiansight/kb/wiki/medianeeds)  
+## 四、[产品](https://github.com/xiansight/kb/wiki/mediaproduct)  
+## 五、[公司](https://github.com/xiansight/kb/wiki/mediatechcompany) 
+## 六、[客户](https://github.com/xiansight/kb/wiki/mediacompany)
+## 七、专家
+## 八、招标项目
+## 九、评标专家
