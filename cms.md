@@ -16,8 +16,14 @@ NewsML-G2是多媒体信息数据及交换格式国际标准标准，包括对�
 1998年英国路透社开发NewsML。  
 2000年IPCT吸收为国际标准发布NewsML1.0。  
 2000年日本新闻协会接受NewsML为行业标准(JIS) X7201:2005。  
-法新社在NewsML-G2基础上开发了AFP NewsML-G2。    
-  * AFP新闻编码标准  
+法新社在NewsML-G2基础上开发了AFP NewsML-G2。  
+在中国，新闻标准化的工作也在推进中，主要代表有：
+2002年新华社推出XinhuaML新华社新闻信息标准  
+2006CNML中文新闻信息置标语言作为国家标准发布   
+NewsML的组织结构如图[附图](http://photo.weibo.com/5718682418/photos/detail/photo_id/4176892608512650/album_id/4175743679614120)   
+NewsML的样例如图[附图](http://photo.weibo.com/5718682418/photos/detail/photo_id/4176893518712041/album_id/4175743679614120)    
+  * 法新社AFP新闻编码标准  
+法新社在IPTC NewsML-G2的基础上，开发了自社的一套标准法新社NewsML-G2[附图](http://photo.weibo.com/5718682418/photos/detail/photo_id/4176894605035378/album_id/4175743679614120)  
 * Photo Metadata  
 图片元数据标准。  
 * Video Metadata Hub  
