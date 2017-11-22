@@ -16,7 +16,13 @@ NewsML-G2是多媒体信息数据交换格式标准。 NewsML-G2用标准的xml�
 * Video Metadata Hub  
 视频内容管理标准。  
 * Media Topics    
-媒体主题分类。  
+媒体主题分类与编码标准。媒体主题分类与编码包含1100个主题分类。详细列表[在此下载](http://cv.iptc.org/newscodes/mediatopic)。媒体分类与主题分类编码是在主题分类编码(Subject Codes)的基础上开发的，从3层扩展到5层，取代了主题分类编码(Subject Codes)标准。 媒体分类与编码标准(NewsCodes)是新闻分类编码标准的一个组成部分。媒体主题分类与编码标准的树形可视化展示[在此](http://show.newscodes.org/index.html?newscodes=medtop&lang=en-GB&startTo=Show)。  
+* Subject Codes  
+主题分类编码作为媒体主题的前身。包含了1400个分类编码。在2010年这个编码分类标准被废弃，被媒体分类与编码标准(Media Topics)所取代。  
+* NewsCodes  
+新闻分类编码。
+  * 新闻受控词表  
+IPTC通过新闻受控词表将媒体分类编码标准化。所有的受控词表列表参见[此处](http://cv.iptc.org/newscodes/)    
 * RightsML  
 媒体行业的权利表达语言。  
 * ninjs  
@@ -27,12 +33,6 @@ NewsML-G2是多媒体信息数据交换格式标准。 NewsML-G2用标准的xml�
 体育类数据模型和格式定义。  
 * EventsML-G2  
 事件数据及模型定义。
-* NewsCodes  
-媒体分类编码。
-  * 媒体受控词表  
-IPTC通过媒体受控词表将媒体分类编码标准化。所有的受控词表列表参加[此处](http://cv.iptc.org/newscodes/)  
-* Subject Codes  
-媒体主题分类作为媒体主题的前身。
 * NewsML 1  
 多媒体新闻交换标准。  
 * IIM  
