@@ -8,7 +8,7 @@
 IPTC是国际出版电讯委员会(International Press Telecommunications Council)[IPTC官网](https://iptc.org)，IPTC元数据就是一种标准格式，可以将以下元数据加入照片信息中，如作者，版权，字幕，细节描述等。IPTC是新闻媒体的全球标准机构，为新闻生态系统提供技术基础。IPTC提出了一系列的内容分类与编码国际标准。  
 IPTC作为全球新闻媒体标准化组织，目前有50多个成员。具有投票权会员：包括中国的新华社，日本新闻协会，英国BBC/出版协会/路透社，美国纽约时报/彭博社/美联社/盖蒂图片社，法国的法新社，德国的德新社，国际报协组织WAN-Ifra等。联合会员包括意大利Eidosmedia等技术厂商。  
 IPTC的使命是整合全球领先的出版商，通讯社和供应商，致力于新闻媒体全球标准的制定。简化信息发布，开发信息管理及交换国际标准。  
-IPTC新闻信息分类与编码国际标准架构图[(附图)](http://photo.weibo.com/5718682418/photos/detail/photo_id/4176878763137948/album_id/4175743679614120)  
+IPTC新闻信息分类与编码国际标准架构图[(附图)](http://photo.weibo.com/5718682418/photos/detail/photo_id/4176878763137948/album_id/4175743679614120),[IPTC官方文档PDF](http://www.iptc.org/std/NewsML-G2/2.12/documentation/IPTC-G2-Implementation_Guide_5.0.pdf)   
 * NITF  
 新闻行业文字格式NITF(News Industry Text Format)是一个XML规范，旨在规范个新闻文章的内容和结构。对新闻信息描述元数据进行了定义。这个格式在新闻业得到广泛应用。包括纽约时报，美联社，法新社等知名机构。包括一些数据公司如LexisNexis之类也利用NITF作为内容存储交换的标准。NITF文本新闻稿件结构化标准，和NewsML-G2互补。
 * NewsML-G2  
