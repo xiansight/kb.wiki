@@ -213,29 +213,29 @@ https://github.com/zoneplus/DL4NLP
 https://github.com/HIT-SCIR/scir-training-day   
 
 ## 九、概念  
-syntax 句法   
-concepts 概念  
-conceptual dimension 概念纬度  
-Conceptual Dictionary 概念字典  
-domain-specific dictionary  
-semantic 语义  
-“semantic relations hold between word meanings”  
-Lexical 词汇的  
-“Lexical relations hold between semantically related word forms”  
-sense 单词意思  
-cognition 认知   
-Tokenization  
-Syntactic Analysis 句法分析  
-Syntactic Transform Script  
-Parsing Tokens  
-Object of Knowledge  
-Disambiguation  
-Conceptual Analysis 概念分析  
-Part-of-speech tagging  
-Hidden Markov Models  
-Natural Language Learning (NLL)  
-Automatic summarization 自动摘要  
-Coreference 指代  
+* syntax 句法   
+* concepts 概念  
+* conceptual dimension 概念纬度  
+* Conceptual Dictionary 概念字典  
+* domain-specific dictionary  
+* semantic 语义  
+* “semantic relations hold between word meanings”  
+* Lexical 词汇的  
+* “Lexical relations hold between semantically related word forms”  
+* sense 单词意思  
+* cognition 认知   
+* Tokenization  
+* Syntactic Analysis 句法分析  
+* Syntactic Transform Script  
+* Parsing Tokens  
+* Object of Knowledge  
+* Disambiguation  
+* Conceptual Analysis 概念分析  
+* Part-of-speech tagging  
+* Hidden Markov Models  
+* Natural Language Learning (NLL)  
+* Automatic summarization 自动摘要  
+* Coreference 指代  
 Anaphor是前指 Cataphora是后指  
 * Ontology 本体论  
 * 类型，属性，实体关系  
