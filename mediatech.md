@@ -1,8 +1,8 @@
 # 媒体技术
 
 ## 一、理论  
-
-### 媒体技术标准   
+ 
+### [媒体技术标准](https://github.com/xiansight/kb/wiki/mediatechbiaozhun)  
 * IPTC国际标准  
 * CNML2.0标准  
 * 《中华人民共和国国家标准:中文新闻信息置标语言(GB/T 20092-2013)》 
