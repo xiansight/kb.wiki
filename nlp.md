@@ -211,3 +211,74 @@ NLP首先是会在信息准备的充分的，并且服务方式本身就是知�
 https://github.com/carpedm20/lstm-char-cnn-tensorflow  
 https://github.com/zoneplus/DL4NLP   
 https://github.com/HIT-SCIR/scir-training-day   
+
+## 九、概念  
+syntax 句法   
+concepts 概念  
+conceptual dimension 概念纬度  
+Conceptual Dictionary 概念字典  
+domain-specific dictionary  
+semantic 语义  
+“semantic relations hold between word meanings”  
+Lexical 词汇的  
+“Lexical relations hold between semantically related word forms”  
+sense 单词意思  
+cognition 认知   
+Tokenization  
+Syntactic Analysis 句法分析  
+Syntactic Transform Script  
+Parsing Tokens  
+Object of Knowledge  
+Disambiguation  
+Conceptual Analysis 概念分析  
+Part-of-speech tagging  
+Hidden Markov Models  
+Natural Language Learning (NLL)  
+Automatic summarization 自动摘要  
+Coreference 指代  
+Anaphor是前指 Cataphora是后指  
+* Ontology 本体论  
+* 类型，属性，实体关系  
+* Domain ontology  
+* controlled vocabularies 受控词表  
+* Cognitive Science 认知科学  
+* Synonymy 同义词  
+* Synset 同义词集合 or synonym ring or  synonym set  
+实际应用：垂直领域的同义词集合，比如国家领导人实体同义词  
+* WordNet  
+* Entity 实体  
+* Noun 名词  
+* Hyponymy 下义词关系  
+如家具－》床－》婴儿床  
+* Hypernym 上义词关系  
+* Meronymy 整体部分关系  
+wordnet用来表示名词之间的关系  
+* Troponyms 方式关系  
+wordnet用来表示动词之间的关系。  
+* Antonymy 反义词  
+wordnet用来表示形容词之间的关系。  
+* entailment 蕴涵  
+wordnet用来表示词之间的关系  
+* morphosemantic 词态语义  
+* Pertainyms    
+* part of speech (POS)  
+* Web Ontology Language (OWL)  
+* taxonomies and classification networks  
+* knowledge representation (KR)  
+* Ontology learning  
+* word-sense disambiguation (WSD) 词义消歧  
+词义消歧有四种方法。  
+（1）Dictionary- and knowledge-based methods: These rely primarily on dictionaries, thesauri, and lexical knowledge bases。  
+（2）Semi-supervised or minimally supervised methods  
+（3）Supervised methods  
+（4）Unsupervised methods  
+* Naïve Bayes classifiers  
+* decision trees  
+* support vector machines  
+* discourse analysis  语篇分析  
+* Named entity recognition (NER) 实体识别  
+* Word segmentation 分词  
+* Topic segmentation and recognition 主题分割与识别  
+* Wordvec   
+* word embedding 词向量  
+* LDA（Latent Dirichlet Allocation） 文档主题生成模型  
