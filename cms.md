@@ -12,7 +12,11 @@ IPTC新闻信息分类与编码国际标准架构图[(附图)](http://photo.weib
 * NITF  
 新闻行业文字格式NITF(News Industry Text Format)是一个XML规范，旨在规范个新闻文章的内容和结构。对新闻信息描述元数据进行了定义。这个格式在新闻业得到广泛应用。包括纽约时报，美联社，法新社等知名机构。包括一些数据公司如LexisNexis之类也利用NITF作为内容存储交换的标准。NITF文本新闻稿件结构化标准，和NewsML-G2互补。
 * NewsML-G2  
-NewsML-G2是多媒体信息数据及交换格式标准，包括对文本、图片、音频、视频和事件的描述标准。 NewsML-G2用标准的xml来描述新闻信息与元数据。目前世界上采用NewsML标准的新闻机构有法新社Agence France-Presse, 美联社Associated Press, Austria Presse Agentur, Deutsche Presse-Agentur, 路透社Thomson Reuters等。NewsML-G2支持文本、图片、视频等多媒体信息的标准化描叙。[官方文档](http://iptc.org/standards/newsml-g2/using-newsml-g2/) 
+NewsML-G2是多媒体信息数据及交换格式国际标准标准，包括对文本、图片、音频、视频和事件的描述标准。 NewsML-G2用标准的xml来描述新闻信息与元数据。目前世界上采用NewsML标准的新闻机构有法新社Agence France-Presse, 美联社Associated Press, Austria Presse Agentur, Deutsche Presse-Agentur, 路透社Thomson Reuters等。NewsML-G2支持文本、图片、视频等多媒体信息的标准化描叙。[官方文档](http://iptc.org/standards/newsml-g2/using-newsml-g2/) 
+1998年英国路透社开发NewsML。  
+2000年IPCT吸收为国际标准发布NewsML1.0。  
+2000年日本新闻协会接受NewsML为行业标准(JIS) X7201:2005。  
+法新社在NewsML-G2基础上开发了AFP NewsML-G2。    
   * AFP新闻编码标准  
 * Photo Metadata  
 图片元数据标准。  
