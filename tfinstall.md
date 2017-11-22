@@ -120,21 +120,30 @@ Successfully installed bleach-1.5.0 html5lib-0.9999999 markdown-2.6.9 numpy-1.13
 Python 3.6.3 (default, Oct  4 2017, 06:09:15)   
 [GCC 4.2.1 Compatible Apple LLVM 9.0.0 (clang-900.0.37)] on darwin  
 Type "help", "copyright", "credits" or "license" for more information.  
->>> import tesnorflow as tf  
+/>>> import tesnorflow as tf  
 Traceback (most recent call last):  
   File "<stdin>", line 1, in <module>  
 ModuleNotFoundError: No module named 'tesnorflow'  
->>> import tensorflow as tf  
->>> hello=tf.constant('hello,tensorflow')  
->>> sess=tf.Session()  
+/>>> import tensorflow as tf  
+/>>> hello=tf.constant('hello,tensorflow')  
+/>>> sess=tf.Session()  
 2017-10-26 19:21:48.857584: W tensorflow/core/platform/cpu_feature_guard.cc:45] The TensorFlow library wasn't compiled to use SSE4.2 instructions, but these are available on your machine and could speed up CPU computations.  
 2017-10-26 19:21:48.857625: W tensorflow/core/platform/cpu_feature_guard.cc:45] The TensorFlow library wasn't compiled to use AVX instructions, but these are available on your machine and could speed up CPU computations.
 2017-10-26 19:21:48.857641: W tensorflow/core/platform/cpu_feature_guard.cc:45] The TensorFlow library wasn't compiled to use AVX2 instructions, but these are available on your machine and could speed up CPU computations.
-2017-10-26 19:21:48.857655: W tensorflow/core/platform/cpu_feature_guard.cc:45] The TensorFlow library wasn't compiled to use FMA instructions, but these are available on your machine and could speed up CPU computations.
->>> print(sess.run(hello))  
+2017-10-26 19:21:48.857655: W tensorflow/core/platform/cpu_feature_guard.cc:45] The TensorFlow library wasn't compiled to use FMA instructions, but these are available on your machine and could speed up CPU computations.  
+/>>> print(sess.run(hello))  
 b'hello,tensorflow'  
 
-
+* 启动tensorflow  
+执行source  /var/app/software/tensorflow/bin/activate脚本启动tensorflow  
+**tony:dl xdwang$ pwd**  
+/Users/xdwang/dl  
+**tony:dl xdwang$ ls**  
+fibo.py			test1.py		xianxinghuigui2.py  
+**tony:dl xdwang$ source  /var/app/software/tensorflow/bin/activate**  
+**(tensorflow) tony:dl xdwang$ pwd**  
+/Users/xdwang/dl  
+(tensorflow) tony:dl xdwang$  
 
 
 
