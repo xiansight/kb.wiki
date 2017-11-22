@@ -3,16 +3,17 @@
 ## 技术领域  
 ### 新闻信息分类与编码  
 * IPTC  
-IPTC是国际出版电讯委员会(International Press Telecommunications Council)[IPTC官网](https://iptc.org)，IPTC元数据就是一种标准格式，可以将以下元数据加入照片信息中，如作者，版权，字幕，细节描述等。IPTC是新闻媒体的全球标准机构，为新闻生态系统提供技术基础。IPTC提出了一系列的内容分类与编码国际标准。
+IPTC是国际出版电讯委员会(International Press Telecommunications Council)[IPTC官网](https://iptc.org)，IPTC元数据就是一种标准格式，可以将以下元数据加入照片信息中，如作者，版权，字幕，细节描述等。IPTC是新闻媒体的全球标准机构，为新闻生态系统提供技术基础。IPTC提出了一系列的内容分类与编码国际标准。  
+IPTC作为全球新闻媒体标准化组织，目前有50多个成员。具有投票权会员：包括中国的新华社，日本新闻协会，英国BBC/出版协会/路透社，美国纽约时报/彭博社/美联社/盖蒂图片社，法国的法新社，德国的德新社，国际报协组织WAN-Ifra等。联合会员包括意大利Eidosmedia等技术厂商。  
+IPTC的使命是整合全球领先的出版商，通讯社和供应商，致力于新闻媒体全球标准的制定。简化信息发布，开发信息管理及交换国际标准。  
+IPTC新闻信息分类与编码国际标准架构图[附图](http://photo.weibo.com/5718682418/photos/detail/photo_id/4176878763137948/album_id/4175743679614120)  
 * NITF  
-新闻行业文字格式NITF(News Industry Text Format)是一个XML规范，旨在规范个新闻文章的内容和结构。对新闻信息描述元数据进行了定义。这个格式在新闻业得到广泛应用。包括纽约时报，美联社，法新社等知名机构。包括一些数据公司如LexisNexis之类也利用NITF作为内容存储交换的标准。
+新闻行业文字格式NITF(News Industry Text Format)是一个XML规范，旨在规范个新闻文章的内容和结构。对新闻信息描述元数据进行了定义。这个格式在新闻业得到广泛应用。包括纽约时报，美联社，法新社等知名机构。包括一些数据公司如LexisNexis之类也利用NITF作为内容存储交换的标准。NITF文本新闻稿件结构化标准，和NewsML-G2互补。
 * NewsML-G2  
-Exchanging text, images, video, audio, events sports data - and packages thereof.  
-[官方文档](http://iptc.org/standards/newsml-g2/using-newsml-g2/)  
-NewsML-G2是多媒体信息数据交换格式标准。 NewsML-G2用标准的xml来描述新闻信息与元数据。目前世界上采用NewsML标准的新闻机构有法新社Agence France-Presse, 美联社Associated Press, Austria Presse Agentur, Deutsche Presse-Agentur, 路透社Thomson Reuters等。NewsML-G2支持文本、图片、视频等多媒体信息的标准化描叙。
+NewsML-G2是多媒体信息数据及交换格式标准，包括对文本、图片、音频、视频和事件的描述标准。 NewsML-G2用标准的xml来描述新闻信息与元数据。目前世界上采用NewsML标准的新闻机构有法新社Agence France-Presse, 美联社Associated Press, Austria Presse Agentur, Deutsche Presse-Agentur, 路透社Thomson Reuters等。NewsML-G2支持文本、图片、视频等多媒体信息的标准化描叙。[官方文档](http://iptc.org/standards/newsml-g2/using-newsml-g2/) 
   * AFP新闻编码标准  
 * Photo Metadata  
-图片描述全球标准。  
+图片元数据标准。  
 * Video Metadata Hub  
 视频内容管理标准。  
 * Media Topics    
@@ -20,23 +21,25 @@ NewsML-G2是多媒体信息数据交换格式标准。 NewsML-G2用标准的xml�
 * Subject Codes  
 主题分类编码作为媒体主题的前身。包含了1400个分类编码。在2010年这个编码分类标准被废弃，被媒体分类与编码标准(Media Topics)所取代。  
 * NewsCodes  
-新闻分类编码。
+新闻分类编码，新闻媒体术语或受控词汇编码标准规约。
   * 新闻受控词表  
 IPTC通过新闻受控词表将媒体分类编码标准化。所有的受控词表列表参见[此处](http://cv.iptc.org/newscodes/)    
 * RightsML  
-媒体行业的权利表达语言。  
+数字版权标准，在W3C的ODRL基础上扩展。  
 * ninjs  
-新闻行业的json标准，用于移动等应用。  
+新闻JSON内部数据交换格式标准，用于内容APIS，新闻客户端新闻数据交换等。  
 * rNews  
-在线网络新闻的内嵌元数据。  
+网页新闻语义标示标准。  
 * SportsML-G2  
 体育类数据模型和格式定义。  
 * EventsML-G2  
-事件数据及模型定义。
+事件数据及模型定义，以事件为中心的新闻数据交换标准，是NewsML-G2的子集。
 * NewsML 1  
 多媒体新闻交换标准。  
 * IIM  
-多媒体新闻交换标准。  
+多媒体新闻交换标准，1997终止。主用在图片，被Adobe的PS采用。  
+* IPTC 7901  
+文本新闻传输标准，世界各大通信社基本都在使用1995版。  
 
 ### 网站内容管理(Web Content Management)
 ### 商业内容管理(Business Content Management)  
