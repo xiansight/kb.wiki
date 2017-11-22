@@ -75,7 +75,6 @@ CNML是中文新闻信息置标语言（Chinese News Markup Language）标准的
   * CNML2的应用实例  
 [附图](http://photo.weibo.com/5718682418/photos/detail/photo_id/4176917581430818/album_id/4175743679614120)  
 
-### 网站内容管理(Web Content Management)
 ### 商业内容管理(Business Content Management)  
 * 多文档类型  
 * 文档共享  
@@ -83,7 +82,32 @@ CNML是中文新闻信息置标语言（Chinese News Markup Language）标准的
 * 自动工作流  
 * 搜索引擎  
 * 团队协作  
-### 内容分析(Content Analytics)
+### 内容结构化    
+* 词法分析  
+  * 分词  
+  * 词性标注  
+* 语义分析  
+  * 词义消歧  
+  * 词嵌入学习  
+  * 语义角色标注  
+  * 句子级深层语义分析  
+  * 篇章分析  
+* 文本分类与聚类  
+  * 文本表示  
+  * 文本分类模型  
+  * 文本聚类  
+* 信息抽取  
+  * 命名实体识别  
+  * 关系抽取  
+  * 事件抽取  
+  * 信息集成  
+* 自动文摘  
+  * 要点筛选  
+  * 文摘合成  
+### 内容检索  
+* 交互式搜索技术  
+* 搜索意图理解技术  
+* 语义搜索技术  
 ### 数字资产管理(Digital Asset Management)  
 * 文档预览  
 * 版本管理  
@@ -102,8 +126,10 @@ CNML是中文新闻信息置标语言（Chinese News Markup Language）标准的
 * 元数据管理  
 * 自动工作流  
 ### 文件存储和分享(File Storage and Sharing)  
-搜索引擎  
-
+* 搜索引擎  
+* 设备同步  
+* Web接口  
+* 文件分享  
 ### 知识管理(Knowledge Management)  
 * [知识图谱技术](https://github.com/xiansight/kb/wiki/kg)  
 ### 本地化(Localization)
@@ -111,5 +137,5 @@ CNML是中文新闻信息置标语言（Chinese News Markup Language）标准的
 * 机密信息受控访问  
 * 数字版本管理  
 ### 表单自动化(Forms Automation)
-### 内容管理工具(CMS Tools)
-### 建站(Website Builder)
+### 内容管理工具(CMS Tools)  
+### 网站内容管理(Web Content Management)  
