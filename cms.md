@@ -23,6 +23,7 @@ NewsML-G2是多媒体信息数据及交换格式国际标准标准，包括对�
 NewsML的组织结构如图[附图](http://photo.weibo.com/5718682418/photos/detail/photo_id/4176892608512650/album_id/4175743679614120)   
 NewsML的样例如图[附图](http://photo.weibo.com/5718682418/photos/detail/photo_id/4176893518712041/album_id/4175743679614120)    
   * 法新社AFP新闻编码标准  
+法新社NewsML-G2[官方文档规约](https://www.afp.com/communication/iris/Guide_to_AFP_NewsML-G2.html)  
 法新社在IPTC NewsML-G2的基础上，开发了自社的一套标准法新社NewsML-G2[附图1](http://photo.weibo.com/5718682418/photos/detail/photo_id/4176894605035378/album_id/4175743679614120) [附图2](http://photo.weibo.com/5718682418/photos/detail/photo_id/4176914167288871/album_id/4175743679614120) ,[附图3](http://photo.weibo.com/5718682418/photos/detail/photo_id/4176915169730992/album_id/4175743679614120),[附图4](http://photo.weibo.com/5718682418/photos/detail/photo_id/4176915312286787/album_id/4175743679614120),[附图5](http://photo.weibo.com/5718682418/photos/detail/photo_id/4176915459089777/album_id/4175743679614120),[附图6](http://photo.weibo.com/5718682418/photos/detail/photo_id/4176915584921031/album_id/4175743679614120)    
   * JIS X7201:2005   
 2000年日本新闻协会接受NewsML为行业标准(JIS) X7201:2005,日报报业普遍支持NewsML。  
