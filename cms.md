@@ -11,29 +11,31 @@ Exchanging text, images, video, audio, events sports data - and packages thereof
 [官方文档](http://iptc.org/standards/newsml-g2/using-newsml-g2/)  
 NewsML-G2是多媒体信息数据交换格式标准。 NewsML-G2用标准的xml来描述新闻信息与元数据。目前世界上采用NewsML标准的新闻机构有法新社Agence France-Presse, 美联社Associated Press, Austria Presse Agentur, Deutsche Presse-Agentur, 路透社Thomson Reuters等。NewsML-G2支持文本、图片、视频等多媒体信息的标准化描叙。
   * AFP新闻编码标准  
-* Photo Metadata
+* Photo Metadata  
 图片描述全球标准。  
-* Video Metadata Hub
+* Video Metadata Hub  
 视频内容管理标准。  
-* Media Topics  
+* Media Topics    
 媒体主题分类。  
-* RightsML
+* RightsML  
 媒体行业的权利表达语言。  
-* ninjs
+* ninjs  
 新闻行业的json标准，用于移动等应用。  
-* rNews
+* rNews  
 在线网络新闻的内嵌元数据。  
-* SportsML-G2
+* SportsML-G2  
 体育类数据模型和格式定义。  
-* EventsML-G2
+* EventsML-G2  
 事件数据及模型定义。
-* NewsCodes
+* NewsCodes  
 媒体分类编码。
-* Subject Codes
+  * 媒体受控词表  
+IPTC通过媒体受控词表将媒体分类编码标准化。所有的受控词表列表参加[此处](http://cv.iptc.org/newscodes/)  
+* Subject Codes  
 媒体主题分类作为媒体主题的前身。
-* NewsML 1
+* NewsML 1  
 多媒体新闻交换标准。  
-* IIM
+* IIM  
 多媒体新闻交换标准。  
 
 ### 网站内容管理(Web Content Management)
