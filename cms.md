@@ -23,7 +23,10 @@ NewsML-G2是多媒体信息数据及交换格式国际标准标准，包括对�
 NewsML的组织结构如图[附图](http://photo.weibo.com/5718682418/photos/detail/photo_id/4176892608512650/album_id/4175743679614120)   
 NewsML的样例如图[附图](http://photo.weibo.com/5718682418/photos/detail/photo_id/4176893518712041/album_id/4175743679614120)    
   * 法新社AFP新闻编码标准  
-法新社在IPTC NewsML-G2的基础上，开发了自社的一套标准法新社NewsML-G2[附图1](http://photo.weibo.com/5718682418/photos/detail/photo_id/4176894605035378/album_id/4175743679614120) [附图2](http://photo.weibo.com/5718682418/photos/detail/photo_id/4176914167288871/album_id/4175743679614120) ,[附图3](http://photo.weibo.com/5718682418/photos/detail/photo_id/4176915169730992/album_id/4175743679614120),[附图4](http://photo.weibo.com/5718682418/photos/detail/photo_id/4176915312286787/album_id/4175743679614120),[附图5](http://photo.weibo.com/5718682418/photos/detail/photo_id/4176915459089777/album_id/4175743679614120),[附图6](http://photo.weibo.com/5718682418/photos/detail/photo_id/4176915584921031/album_id/4175743679614120)       
+法新社在IPTC NewsML-G2的基础上，开发了自社的一套标准法新社NewsML-G2[附图1](http://photo.weibo.com/5718682418/photos/detail/photo_id/4176894605035378/album_id/4175743679614120) [附图2](http://photo.weibo.com/5718682418/photos/detail/photo_id/4176914167288871/album_id/4175743679614120) ,[附图3](http://photo.weibo.com/5718682418/photos/detail/photo_id/4176915169730992/album_id/4175743679614120),[附图4](http://photo.weibo.com/5718682418/photos/detail/photo_id/4176915312286787/album_id/4175743679614120),[附图5](http://photo.weibo.com/5718682418/photos/detail/photo_id/4176915459089777/album_id/4175743679614120),[附图6](http://photo.weibo.com/5718682418/photos/detail/photo_id/4176915584921031/album_id/4175743679614120)    
+  * JIS X7201:2005   
+2000年日本新闻协会接受NewsML为行业标准(JIS) X7201:2005,日报报业普遍支持NewsML。  
+NEC NewsGlobeⅢ全媒体采编平台基于NewsML开发。     
 * Photo Metadata  
 图片元数据标准。  
 * Video Metadata Hub  
@@ -52,6 +55,24 @@ IPTC通过新闻受控词表将媒体分类编码标准化。所有的受控词�
 多媒体新闻交换标准，1997终止。主用在图片，被Adobe的PS采用。  
 * IPTC 7901  
 文本新闻传输标准，世界各大通信社基本都在使用1995版。  
+* CNML2.0  
+GB/T 20092-2006  中文新闻信息置标语言(CNML)，2006年1月5日正式批准为国家标准，2006年5月1日发布实施。  
+  * 宏观层面  
+资源整合，信息共享，保护和利用数据资产，为智能化新技术应用奠定基础。  
+  * 技术层面  
+面向多媒体，跨平台，实现新闻实现统一的格式架构，实现创建、存储、显示、处理、发布、管理全过程格式统一；  
+面向多种发布渠道和接收工具，实现“一次生成，任意发布”，提高工作效率和新闻时效；  
+可以灵活地包装、组织新闻内容，如图文互动、专题稿、组合报道等等；  
+为新闻信息管理提供支撑，可实现自动改稿、撤稿、角色管理、版本跟踪等。  
+利于信息精确查询和深度挖掘，避免信息垃圾的困扰；  
+数据可验证，保证数据格式的完整、信息有效；  
+支持多种不同角度的主题分类体系，一篇稿件，多种使用，多种展示，实现服务个性化；  
+  * CNML2的适用范围  
+CNML是中文新闻信息置标语言（Chinese News Markup Language）标准的简称，它是用于新闻信息采集、编辑、生成、发布、存储、检索、评估反馈等新闻信息生命周期的各个环节使用的与国际接轨、又符合中国特色的多媒体新闻信息元数据规范。采用了XML技术，支持文字、图片、图形、音频、视频等多种媒体类型以及多媒体混合的新闻信息的描述，支持对新闻信息间关系和语义的描述。CNML标准规定了新闻行业中文新闻信息的元数据和结构，以实现新闻信息的内容描述、交换和再利用。CNML标准适用于新闻信息电子数据的“采集、编辑、生成、发布、存储、检索、评估反馈”等新闻信息生命周期的各个环节；也适用于新闻行业同非新闻单位之间的数据交换。CNML标准的使用对象包括报刊、广播、电视、通讯社、新闻网站等新闻内容提供商及媒体应用软件开发商和服务商。  
+  * CNML2的概念模型  
+[附图](http://photo.weibo.com/5718682418/photos/detail/photo_id/4176917203949257/album_id/4175743679614120)  
+  * CNML2的应用实例  
+[附图](http://photo.weibo.com/5718682418/photos/detail/photo_id/4176917581430818/album_id/4175743679614120)  
 
 ### 网站内容管理(Web Content Management)
 ### 商业内容管理(Business Content Management)  
