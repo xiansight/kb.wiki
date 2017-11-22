@@ -1,4 +1,4 @@
-# 汪小东的知识库  
+# 知识库  
 
 ## [媒体技术](https://github.com/xiansight/kb/wiki/mediatech) 
 ## [媒体智能MediaIntelligence](https://github.com/xiansight/kb/wiki/MediaIntelligence)  
