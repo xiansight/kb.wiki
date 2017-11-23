@@ -80,22 +80,11 @@ Hinton与他的两个研究生，Abdel-rahman Mohamed和George Dahl，展现了�
 ***
 
 
-## 五、公司  
+## 五、[公司](https://github.com/xiansight/kb/wiki/aicompany)  
 ***
 
-## 六、专家  
+## 六、[专家](https://github.com/xiansight/kb/wiki/aizhuanjia)  
 ***
-* Geoffrey Hinton    
-已经任职谷歌。  
-* Yoshua Bengion  
-Yoshua Bengion是深度学习的巨人。大约在1986年，他就开始进行语言识别方向的神经网络研究工作，也参与了许多使用ANN和RNN进行语言识别的学术论文，最后进入AT&T BELL实验室工作，Yann LeCun正好也在那里攻克CNN。 实际上，1995年，两位共同发表了文章「Convolutional Networks for Images, Speech, and Time-Series」，这是他们第一次合作，后来他们也进行了许多合作。  
-* Yann LeCun  
-已经任职Facebook。  
-* Juergen schmidhuber    
-* 吴恩达  
-Coursera、谷歌、百度  
-* Bengi  
-* Hochreiter 
 
 ## 七、开源项目  
 ***  
