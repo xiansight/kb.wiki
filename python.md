@@ -11,6 +11,35 @@ NumPy是一个科学计算库。
 [官网](http://pandas.pydata.org),开源数据分析库。  
 
 ### 编程语法  
+* 内置数据类型  
+Python中的变量不需要声明。每个变量在使用前都必须赋值，变量赋值以后该变量才会被创建。python内置
+数据类型包括
+  * int、float、bool、complex（复数）  
+a, b, c, d = 20, 5.5, True, 4+3j  
+  * str 
+s = 'Yes,he doesn\'t'，Python中的字符串str用单引号(‘ ')或双引号(“ ”)括起来，同时使用反斜杠(\)转义特殊字符，Python中的字符串不能改变。  
+  * list（列表）  
+a = ['him', 25, 100, 'her'] ,列表中元素的类型可以不相同,列表中的元素是可以改变的。 
+  * tuple（元组）  
+a = (1991, 2014, 'physics', 'math')，元组中的元素类型也可以不相同，元组的元素不能修改。    
+  * set（集合）  
+student = {'Tom', 'Jim', 'Mary', 'Tom', 'Jack', 'Rose'}，set是一个无序不重复元素的集。  
+  * dictionary（字典）    
+tel = {'Jack':1557, 'Tom':1320, 'Rose':1886}  ，一个无序的键 : 值对集合  
+* 容器数据类型  
+collections模块在python内置数据类型的基础上，提供了几个额外的数据类型。  
+  * namedtuple(): 生成可以使用名字来访问元素内容的tuple子类
+  * deque: 双端队列，可以快速的从另外一侧追加和推出对象
+  * Counter: 计数器，主要用来计数  
+  * OrderedDict: 有序字典  
+  * defaultdict: 带有默认值的字典    
+  * ChainMap: ChainMap类可把多个字典或者其它映射对象放在一起，组成一个单一的、可更新的映射对象。   
+  * UserDict: 用户自定义字典类UserDict，它是封装了一个字典类dict。主要使用来拷贝一个字典的数据，而不是共享同一份数据。    
+  * UserList: 用户自定义列表类UserList  
+  * UserString: 用户自定义字符串类UserString    
+
+
+
 * 模块Modules  
 一个模块就是一个文件,以.py结尾。  
   * 模块引用  
@@ -37,5 +66,3 @@ echo.echofilter(input, output, delay=0.7, atten=4)
 或者  
 from sound.effects.echo import echofilter  
 echofilter(input, output, delay=0.7, atten=4)  
-
-
