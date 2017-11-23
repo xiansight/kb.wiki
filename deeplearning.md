@@ -47,6 +47,7 @@ Hinton与他的两个研究生，Abdel-rahman Mohamed和George Dahl，展现了�
 ***
 
 ### 算法  
+* Perceptron    
 * 多层感知器（MLP）  
 * 卷积神经网络（[CNN](https://github.com/xiansight/kb/wiki/cnn)）  
 * 递归神经网络（[RNN](https://github.com/xiansight/kb/wiki/rnn)）  
