@@ -9,18 +9,18 @@
 
 ### 报社  
 * 党报  
-  * 人民日报社  
+  * [人民日报社](https://github.com/xiansight/kb/wiki/rmrb)  
 集团技术部主任高庆， 
   * 北京日报社  
 集团技术部主任李彦奎，  
   * 解放军报社  
 技术部主任吴芳， 
   * 光明日报社  
-  * 中国日报社  
+  * [中国日报社](https://github.com/xiansight/kb/wiki/zgrb)   
 技术部主任甘永清，该社报社采编系统2013年引入意大利Eidosmedia的Method采编系统。   
   * 中国青年报社  
 技术部主任刘晓芳，  
-  * 南方报业传媒集团  
+  * [南方报业传媒集团](https://github.com/xiansight/kb/wiki/nfby)   
   * 石家庄日报  
 和zaker有合作，  
   * 云南日报报业集团  
@@ -28,6 +28,7 @@
   * 温州日报报业集团  
   * 河北日报报业集团  
   * 深圳报业集团  
+  * [浙江日报](https://github.com/xiansight/kb/wiki/zjrb)  
 
 技术部主任宫魁，    
 * 晚报/都市报  
