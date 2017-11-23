@@ -23,7 +23,7 @@
   * [南方报业传媒集团](https://github.com/xiansight/kb/wiki/nfby)   
   * 石家庄日报  
 和zaker有合作，  
-  * 云南日报报业集团  
+  * [云南日报报业集团](https://github.com/xiansight/kb/wiki/ynrb)   
   * 大众报业集团  
   * 温州日报报业集团  
   * 河北日报报业集团  
