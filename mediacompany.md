@@ -46,7 +46,7 @@
 ### 电视  
 * CCTV
 ### 通讯社  
-* 新华社  
+* [新华社](https://github.com/xiansight/kb/wiki/xhs)     
   * 中经社
 ### 电影  
 ### 音像制品    
