@@ -1,4 +1,5 @@
 # Python  
+[Python3.6官方开发文档手册](https://docs.python.org/3.6/)  
 
 ### 语言包  
 * NLTK  
