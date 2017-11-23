@@ -15,6 +15,11 @@
 ## 四、[产品](https://github.com/xiansight/kb/wiki/mediaproduct)  
 ## 五、[公司](https://github.com/xiansight/kb/wiki/mediatechcompany) 
 ## 六、[客户](https://github.com/xiansight/kb/wiki/mediacompany)
-## 七、专家
+## 七、专家  
+* 郭全中  
+国家行政学院社会和文化教研部高级经济师  
+
+
+
 ## 八、招标项目
 ## 九、评标专家
