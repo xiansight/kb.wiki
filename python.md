@@ -8,7 +8,11 @@
 * Numpy  
 NumPy是一个科学计算库。  
 * pandas  
-[官网](http://pandas.pydata.org),开源数据分析库。  
+[官网](http://pandas.pydata.org),开源数据分析库。 
+* Scikit-learn  
+[官网](http://scikit-learn.org)   
+对传统的机器学习，包括预处理，特征工程，模型构建，验证等的完整实现。
+
 
 ### 编程语法  
 * 内置数据类型  
@@ -51,7 +55,7 @@ fib(500)
   * 模块执行  
 python3 fibo.py <arguments>  
   * 标准模块  
-python解释器自带一些标准模块。import sys ，import builtins，  
+python解释器自带一些标准模块。import sys ，import builtins，from collections import Counter，   
   * dir()函数  
  dir(modulename)列出指定模块中所有的命名列表。dir()列出当前模块中所有的命名列表。  
   * 包Packages  
