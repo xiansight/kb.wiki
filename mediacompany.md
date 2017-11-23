@@ -33,7 +33,7 @@
 技术部主任宫魁，    
 * 晚报/都市报  
 * 财经报  
-  * 经济日报社  
+  * [经济日报社](https://github.com/xiansight/kb/wiki/jjrb)    
 
 * 行业报  
   * 中国石化报  
