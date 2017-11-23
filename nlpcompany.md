@@ -10,4 +10,4 @@
 
 ### 海量NLP  
 
-### 拓尔思(TRS)NLP  
+### [拓尔思TRS](https://github.com/xiansight/kb/wiki/trs)NLP  
