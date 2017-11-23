@@ -16,6 +16,8 @@
 ## 五、[公司](https://github.com/xiansight/kb/wiki/mediatechcompany) 
 ## 六、[客户](https://github.com/xiansight/kb/wiki/mediacompany)
 ## 七、专家  
+* 谢胜和  
+中国新闻技术工作者联合会理事长(2017年)  
 * 郭全中  
 国家行政学院社会和文化教研部高级经济师  
 
