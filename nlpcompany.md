@@ -5,12 +5,18 @@
 
 ### 腾讯文智  
 * 演示demo：[演示](http://nlp.qq.com/index.cgi)  
-  
+
+### 阿里NLP    
+* 演示demo：[演示](https://data.aliyun.com/product/nlp?spm=a2c0j.10657759.765261.335.7aa3b88bG9jXx6)  
+
 ### 东软Deepcogni  
 * 演示demo：[演示](http://www.sacadeepcogni.com)  (demo/123456)  
 
 ### 百度NLP  
 * 演示demo：[演示1](http://ai.baidu.com) [演示2](http://ai.baidu.com/tech/nlp)    
+
+### 搜狗实验室NLP  
+* 演示demo：[演示](http://www.sogou.com/labs/webservice/)  
 
 ### 海量NLP  
 
