@@ -1,14 +1,16 @@
 # NLP公司  
 
 ### 玻森数据  
+* 演示demo：[演示](http://bosonnlp.com/demo?source=home-banner)  
 
 ### 腾讯文智  
-
+* 演示demo：[演示](http://nlp.qq.com/index.cgi)  
+  
 ### 东软Deepcogni  
-演示demo：http://www.sacadeepcogni.com  (demo/123456)  
-
+* 演示demo：[演示](http://www.sacadeepcogni.com)  (demo/123456)  
 
 ### 百度NLP  
+* 演示demo：[演示1](http://ai.baidu.com) [演示2](http://ai.baidu.com/tech/nlp)    
 
 ### 海量NLP  
 
