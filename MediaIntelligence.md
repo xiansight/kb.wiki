@@ -10,7 +10,10 @@
 
 
 ## 一、基础理论  
-
+### 语音  
+### 图像  
+### 文本  
+### 数据  
 
 ## 二、核心技术  
 ### [NLP技术](https://github.com/xiansight/kb/wiki/nlp)  
@@ -127,6 +130,8 @@
 
 ## 五、[公司运作](https://github.com/xiansight/mi/wiki/micompany)
 ## 六、商业模式    
+### 卖数据  
+
 ## 附录1、[专家](https://github.com/xiansight/mi/wiki/aizhuanjia)  
 
 ## 附录2、招标项目  
