@@ -1,5 +1,8 @@
 # NLP公司  
 
+### IBM Watson  
+* [watson-developer-cloud/java-sdk(from github)](https://github.com/watson-developer-cloud/java-sdk)  
+
 ### 玻森数据  
 * 演示demo：[演示](http://bosonnlp.com/demo?source=home-banner)  
 
