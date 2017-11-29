@@ -9,15 +9,15 @@
 
 
 
-## 一、理论  
+## 一、基础理论  
 
 
-## 二、技术  
+## 二、核心技术  
 ### [NLP技术](https://github.com/xiansight/kb/wiki/nlp)  
 ### [深度学习](https://github.com/xiansight/kb/wiki/deeplearning)  
 ### [大数据应用技术](https://github.com/xiansight/kb/wiki/bigdata)  
 
-## 三、需求  
+## 三、市场需求  
 媒体智能的三大应用领域：精准传播，智能生产，数据服务  
 ### 精准传播  
  * 监：传播舆情监控  
@@ -114,7 +114,7 @@
 
 
 
-## 四、产品  
+## 四、产品研发  
 * 百度度秘  
 2016年，百度在度秘APP上推出「为你写诗」功能，可以让用户任意输入题目生成古诗。  
 * 微软小冰  
@@ -125,10 +125,11 @@
 贤二小法师是北京龙泉寺推出的智能机器人，它能够在网上与人们对话，把佛学中的一些哲理用聪明又卖萌的形式说出来。这个小机器人用到的只是非常简单的人工智能技术，却引起了很多人对龙泉寺的好奇，不仅让佛法文化更加喜闻乐见，还带动了“贤二小法师”以及龙泉寺其他周边产品的市场。  
 
 
-## 五、[专家](https://github.com/xiansight/mi/wiki/aizhuanjia)
-## 六、[公司](https://github.com/xiansight/mi/wiki/micompany)
+## 五、[公司运作](https://github.com/xiansight/mi/wiki/micompany)
+## 六、商业模式    
+## 附录1、[专家](https://github.com/xiansight/mi/wiki/aizhuanjia)  
 
-## 七、招标项目  
+## 附录2、招标项目  
 * 新华社“一带一路”经济信息服务项目-新华丝路数据库智能化升级子项    
 招标公司：中钢招标有限责任公司   
 
@@ -204,7 +205,7 @@
 招标公司：  
 
 
-## 八、评标专家   
+## 附录3、评标专家   
 王大坚  
 郭慧馨  
 杨波  
