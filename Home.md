@@ -7,3 +7,4 @@
 ## [大数据应用](https://github.com/xiansight/kb/wiki/bigdata)  
 ## [内容管理CMS](https://github.com/xiansight/kb/wiki/cms)  
 ## [附录:语料](https://github.com/xiansight/kb/wiki/yuliao) 
+## [其他](https://github.com/xiansight/kb/wiki/qita)   
