@@ -5,4 +5,5 @@
 mac版视频编辑软件  
 * iMovie  
 * Final Cut Pro X  
+[百度网盘下载](https://pan.baidu.com/s/1dEB9T9f)  
 * Adobe Premier    
