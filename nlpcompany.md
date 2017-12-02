@@ -32,5 +32,8 @@
 
 ### [拓尔思TRS](https://github.com/xiansight/kb/wiki/trs)NLP  
 
+### [Apache OpenNLP](http://opennlp.apache.org)  
+### [Stanford CoreNLP](https://stanfordnlp.github.io/CoreNLP/)  
+
 ### 其他  
 http://bmp.neusoft.com/search  
