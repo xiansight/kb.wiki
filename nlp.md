@@ -210,9 +210,11 @@ NLP首先是会在信息准备的充分的，并且服务方式本身就是知�
 * CIKM  
 
 ## 八、开源项目  
-https://github.com/carpedm20/lstm-char-cnn-tensorflow  
-https://github.com/zoneplus/DL4NLP   
-https://github.com/HIT-SCIR/scir-training-day   
+* [Apache OpenNLP](http://opennlp.apache.org)  
+* [Stanford CoreNLP](https://stanfordnlp.github.io/CoreNLP/)  
+* https://github.com/carpedm20/lstm-char-cnn-tensorflow  
+* [DL4NLP](https://github.com/zoneplus/DL4NLP)   
+* https://github.com/HIT-SCIR/scir-training-day   
 
 ## 九、概念  
 * syntax 句法   
