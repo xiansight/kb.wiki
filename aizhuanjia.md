@@ -8,7 +8,7 @@ Yoshua Bengion是深度学习的巨人。大约在1986年，他就开始进行�
 * Yann LeCun  
 已经任职Facebook。  
 * Juergen schmidhuber  
-* 吴恩达  
+* 吴恩达Andrew Ng  
 Coursera、谷歌、百度  
 * Bengi  
 * Hochreiter    
@@ -16,6 +16,10 @@ Coursera、谷歌、百度
 [个人学术主页](http://cs.stanford.edu/people/karpathy/)  
 [个人博客](http://karpathy.github.io)  
 论文:[The Unreasonable Effectiveness of Recurrent Neural Networks](http://karpathy.github.io/2015/05/21/rnn-effectiveness/)  
+* Ian Goodfellow  
+* Dzmitry Bahdanau  
+* Tomas Mikolov  
+* Ilya Sutskever  
 
 
 ### 2017年获聘新一代人工智能战略咨询委员会成员27位专家  
