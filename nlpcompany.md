@@ -4,6 +4,12 @@
 * [API Reference](https://www.ibm.com/watson/developercloud/natural-language-understanding/api/v1/?cm_mc_sid_50200000=1511898418&cm_mc_sid_52640000=1511898418&cm_mc_uid=16310025689415118984187)  
 * [watson-developer-cloud/java-sdk(from github)](https://github.com/watson-developer-cloud/java-sdk)  
 
+### 亚马逊NLP
+* [Amazon Comprehend](https://github.com/xiansight/kb/wiki/amazonai)
+
+### 微软NLP
+* [microsoft nlp](https://github.com/xiansight/kb/wiki/microsoft)
+
 ### 玻森数据  
 * 演示demo：[演示](http://bosonnlp.com/demo?source=home-banner)  
 
