@@ -1,5 +1,45 @@
 # 人工智能公司
 
+
+## 综合类  
+
+***
+* [微软AI](https://github.com/xiansight/kb/wiki/microsoft)  
+
+
+## 语音类  
+***
+* 科大讯飞  
+* 声智科技  
+<http://www.soundai.com>  
+
+
+## 视觉类  
+***
+* 旷视科技（ Face++）  
+旷视是一家极客性质的公司，印奇与他的团队很早便制定了“三步走”的发展战略——第一步是搭建Face++的人脸识别云服务平台，目标是识人；第二步则是Image++，识别万物；最后则是实现“所见即所得”的机器之眼。  
+* 云从科技  
+<http://www.cloudwalk.cn>人工智能国家队。  
+
+
+
+## NLP类  
+***
+[nlp公司列表](https://github.com/xiansight/kb/wiki/nlpcompany)  
+
+
+## 大数据类  
+
+***
+
+
+## 媒体智能类  
+
+***
+[媒体智能公司列表](https://github.com/xiansight/kb/wiki/micompany)  
+
+
+
 ## AI上市公司  
 ### 主板    
 * 科大讯飞  
@@ -81,35 +121,3 @@
 * 中科鼎富科技  
 * 量化派  
 * 品友互动  
-
-
-## 语音AI公司  
-***
-* 科大讯飞  
-* 声智科技  
-<http://www.soundai.com>  
-
-
-## 图像AI公司  
-***
-* 旷视科技（ Face++）  
-旷视是一家极客性质的公司，印奇与他的团队很早便制定了“三步走”的发展战略——第一步是搭建Face++的人脸识别云服务平台，目标是识人；第二步则是Image++，识别万物；最后则是实现“所见即所得”的机器之眼。  
-* 云从科技  
-<http://www.cloudwalk.cn>人工智能国家队。  
-
-
-
-## NLP公司  
-***
-[nlp公司列表](https://github.com/xiansight/kb/wiki/nlpcompany)  
-
-
-## 大数据公司  
-
-***
-
-
-## 媒体智能公司  
-
-***
-[媒体智能公司列表](https://github.com/xiansight/kb/wiki/micompany)  
