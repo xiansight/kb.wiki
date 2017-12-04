@@ -2,7 +2,7 @@
 
 ## 大数据类AI公司  
 ***  
-
+* [新华智云](https://github.com/xiansight/kb/wiki/xhzy)  
 * [百分点](https://github.com/xiansight/kb/wiki/bfd)  
 * [中科闻歌](https://github.com/xiansight/kb/wiki/zkwg)  
 * [凡闻科技](https://github.com/xiansight/kb/wiki/fwkj)    
