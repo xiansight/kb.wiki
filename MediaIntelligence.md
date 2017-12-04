@@ -1,5 +1,7 @@
 
 # 媒体智能  
+[<-返回上一级](https://github.com/xiansight/kb/wiki)  
+
 我对媒体发展趋势整体架构的框架式描述经历了两个版本的升级，可以称之为Media1.0架构和Media2.0架构。  
   
 **Media1.0架构**：融合、移动、智能  [(Media1.0架构图)](http://photo.weibo.com/5718682418/photos/detail/photo_id/4175746846338405/album_id/4175743679614120)  
